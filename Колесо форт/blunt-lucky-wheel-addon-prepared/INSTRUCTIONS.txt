@@ -1,0 +1,10 @@
+How to install the Blunt Lucky Wheel Addon:
+
+1. Unzip this archive.
+2. Copy all files into the main plugin directory of woo-lucky-wheel.
+3. Modify or include code where necessary in the original plugin to support these addons.
+4. Files included:
+   - blunt-check-ticket.php
+   - blunt-buy-popup.php
+   - blunt-custom-scripts.js
+   - blunt-wheel-manager.php
